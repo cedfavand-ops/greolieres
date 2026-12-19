@@ -1,88 +1,28 @@
 {
   "offset_profile": {
     "0": -5.0,
-    "1": -7.76,
-    "2": -9.99,
-    "3": -11.39,
-    "4": -12.3,
-    "5": -12.9,
-    "6": -13.33,
+    "1": -7.68,
+    "2": -9.87,
+    "3": -11.32,
+    "4": -12.25,
+    "5": -12.87,
+    "6": -13.32,
     "7": -13.69,
-    "8": -14.03,
-    "9": -14.21,
-    "10": -14.22,
-    "11": -14.42,
-    "12": -14.47,
-    "13": -14.34,
+    "8": -14.01,
+    "9": -14.18,
+    "10": -14.25,
+    "11": -14.4,
+    "12": -14.44,
+    "13": -14.32,
     "14": -14.09,
-    "15": -13.81,
+    "15": -13.82,
     "16": -13.57
   },
   "alpha": 0.25,
-  "last_processed_night": "2026-12-17",
+  "last_processed_night": "2026-12-18",
   "last_night_error_c": null,
   "last_night_samples": 0,
   "history": [
-    {
-      "night": "2026-09-12",
-      "buckets_learned": [
-        {
-          "bucket": 2,
-          "error_c": -6.5,
-          "offset_after": -6.47
-        },
-        {
-          "bucket": 3,
-          "error_c": -10.1,
-          "offset_after": -8.61
-        },
-        {
-          "bucket": 4,
-          "error_c": -10.1,
-          "offset_after": -8.88
-        },
-        {
-          "bucket": 5,
-          "error_c": -11.2,
-          "offset_after": -10.07
-        },
-        {
-          "bucket": 6,
-          "error_c": -12.3,
-          "offset_after": -10.64
-        },
-        {
-          "bucket": 7,
-          "error_c": -13.0,
-          "offset_after": -11.19
-        },
-        {
-          "bucket": 8,
-          "error_c": -13.8,
-          "offset_after": -11.59
-        },
-        {
-          "bucket": 9,
-          "error_c": -13.9,
-          "offset_after": -12.05
-        },
-        {
-          "bucket": 10,
-          "error_c": -13.7,
-          "offset_after": -11.9
-        },
-        {
-          "bucket": 11,
-          "error_c": -14.5,
-          "offset_after": -12.22
-        },
-        {
-          "bucket": 12,
-          "error_c": -13.9,
-          "offset_after": -11.94
-        }
-      ]
-    },
     {
       "night": "2026-09-13",
       "buckets_learned": [
@@ -3562,6 +3502,10 @@
     },
     {
       "night": "2026-12-17",
+      "buckets_learned": []
+    },
+    {
+      "night": "2026-12-18",
       "buckets_learned": []
     }
   ]
