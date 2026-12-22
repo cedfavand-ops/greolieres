@@ -1,98 +1,28 @@
 {
   "offset_profile": {
-    "0": -5.0,
-    "1": -7.54,
-    "2": -9.66,
-    "3": -11.16,
-    "4": -12.15,
-    "5": -12.81,
-    "6": -13.29,
-    "7": -13.67,
-    "8": -13.97,
-    "9": -14.15,
-    "10": -13.8,
-    "11": -11.67,
-    "12": -11.39,
-    "13": -13.21,
-    "14": -11.03,
-    "15": -9.8,
+    "0": -4.25,
+    "1": -6.64,
+    "2": -8.65,
+    "3": -10.18,
+    "4": -11.18,
+    "5": -11.79,
+    "6": -12.45,
+    "7": -13.18,
+    "8": -13.65,
+    "9": -14.02,
+    "10": -13.53,
+    "11": -11.95,
+    "12": -11.71,
+    "13": -12.61,
+    "14": -11.17,
+    "15": -9.76,
     "16": -8.3
   },
   "alpha": 0.25,
-  "last_processed_night": "2026-12-20",
-  "last_night_error_c": -1.85,
-  "last_night_samples": 6,
+  "last_processed_night": "2026-12-21",
+  "last_night_error_c": -7.92,
+  "last_night_samples": 9,
   "history": [
-    {
-      "night": "2026-09-15",
-      "buckets_learned": [
-        {
-          "bucket": 1,
-          "error_c": -0.6,
-          "offset_after": -2.99
-        },
-        {
-          "bucket": 2,
-          "error_c": -3.4,
-          "offset_after": -5.88
-        },
-        {
-          "bucket": 3,
-          "error_c": -3.0,
-          "offset_after": -7.25
-        },
-        {
-          "bucket": 4,
-          "error_c": -7.7,
-          "offset_after": -8.68
-        },
-        {
-          "bucket": 5,
-          "error_c": -9.0,
-          "offset_after": -9.98
-        },
-        {
-          "bucket": 6,
-          "error_c": -10.4,
-          "offset_after": -10.93
-        },
-        {
-          "bucket": 7,
-          "error_c": -11.3,
-          "offset_after": -11.22
-        },
-        {
-          "bucket": 8,
-          "error_c": -12.1,
-          "offset_after": -12.0
-        },
-        {
-          "bucket": 9,
-          "error_c": -11.9,
-          "offset_after": -12.56
-        },
-        {
-          "bucket": 10,
-          "error_c": -11.0,
-          "offset_after": -12.37
-        },
-        {
-          "bucket": 11,
-          "error_c": -12.1,
-          "offset_after": -12.51
-        },
-        {
-          "bucket": 12,
-          "error_c": -12.0,
-          "offset_after": -12.41
-        },
-        {
-          "bucket": 13,
-          "error_c": -9.3,
-          "offset_after": -10.05
-        }
-      ]
-    },
     {
       "night": "2026-09-16",
       "buckets_learned": [
@@ -3470,6 +3400,56 @@
           "bucket": 16,
           "error_c": -6.1,
           "offset_after": -8.3
+        }
+      ]
+    },
+    {
+      "night": "2026-12-21",
+      "buckets_learned": [
+        {
+          "bucket": 0,
+          "error_c": -2.0,
+          "offset_after": -4.25
+        },
+        {
+          "bucket": 1,
+          "error_c": -4.2,
+          "offset_after": -6.71
+        },
+        {
+          "bucket": 2,
+          "error_c": -5.9,
+          "offset_after": -8.72
+        },
+        {
+          "bucket": 3,
+          "error_c": -7.6,
+          "offset_after": -10.27
+        },
+        {
+          "bucket": 4,
+          "error_c": -8.5,
+          "offset_after": -11.24
+        },
+        {
+          "bucket": 5,
+          "error_c": -8.7,
+          "offset_after": -11.78
+        },
+        {
+          "bucket": 6,
+          "error_c": -9.8,
+          "offset_after": -12.42
+        },
+        {
+          "bucket": 7,
+          "error_c": -12.0,
+          "offset_after": -13.25
+        },
+        {
+          "bucket": 8,
+          "error_c": -12.6,
+          "offset_after": -13.63
         }
       ]
     }
