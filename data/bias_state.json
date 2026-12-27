@@ -1,103 +1,28 @@
 {
   "offset_profile": {
-    "0": -4.81,
-    "1": -7.66,
-    "2": -9.54,
-    "3": -10.87,
-    "4": -11.82,
-    "5": -12.53,
-    "6": -13.05,
-    "7": -13.11,
-    "8": -13.22,
-    "9": -13.29,
-    "10": -13.38,
-    "11": -13.12,
-    "12": -12.91,
-    "13": -12.97,
-    "14": -12.83,
-    "15": -12.55,
+    "0": -4.58,
+    "1": -7.71,
+    "2": -9.76,
+    "3": -11.0,
+    "4": -11.95,
+    "5": -12.66,
+    "6": -13.18,
+    "7": -13.25,
+    "8": -13.5,
+    "9": -13.76,
+    "10": -13.96,
+    "11": -13.76,
+    "12": -13.6,
+    "13": -13.06,
+    "14": -12.81,
+    "15": -12.7,
     "16": -13.25
   },
   "alpha": 0.25,
-  "last_processed_night": "2026-12-25",
-  "last_night_error_c": -15.85,
-  "last_night_samples": 18,
+  "last_processed_night": "2026-12-26",
+  "last_night_error_c": -12.71,
+  "last_night_samples": 13,
   "history": [
-    {
-      "night": "2026-09-20",
-      "buckets_learned": [
-        {
-          "bucket": 0,
-          "error_c": -0.6,
-          "offset_after": -0.88
-        },
-        {
-          "bucket": 1,
-          "error_c": -4.4,
-          "offset_after": -3.29
-        },
-        {
-          "bucket": 2,
-          "error_c": -6.3,
-          "offset_after": -5.26
-        },
-        {
-          "bucket": 3,
-          "error_c": -7.4,
-          "offset_after": -6.88
-        },
-        {
-          "bucket": 4,
-          "error_c": -10.5,
-          "offset_after": -8.75
-        },
-        {
-          "bucket": 5,
-          "error_c": -11.4,
-          "offset_after": -9.73
-        },
-        {
-          "bucket": 6,
-          "error_c": -12.4,
-          "offset_after": -10.39
-        },
-        {
-          "bucket": 7,
-          "error_c": -11.5,
-          "offset_after": -10.34
-        },
-        {
-          "bucket": 8,
-          "error_c": -12.8,
-          "offset_after": -10.85
-        },
-        {
-          "bucket": 9,
-          "error_c": -13.6,
-          "offset_after": -11.72
-        },
-        {
-          "bucket": 10,
-          "error_c": -13.3,
-          "offset_after": -12.0
-        },
-        {
-          "bucket": 11,
-          "error_c": -13.8,
-          "offset_after": -12.22
-        },
-        {
-          "bucket": 12,
-          "error_c": -14.6,
-          "offset_after": -12.17
-        },
-        {
-          "bucket": 13,
-          "error_c": -13.8,
-          "offset_after": -10.9
-        }
-      ]
-    },
     {
       "night": "2026-09-21",
       "buckets_learned": [
@@ -3600,6 +3525,76 @@
           "bucket": 16,
           "error_c": -15.9,
           "offset_after": -13.25
+        }
+      ]
+    },
+    {
+      "night": "2026-12-26",
+      "buckets_learned": [
+        {
+          "bucket": 0,
+          "error_c": -3.9,
+          "offset_after": -4.58
+        },
+        {
+          "bucket": 1,
+          "error_c": -8.7,
+          "offset_after": -7.92
+        },
+        {
+          "bucket": 2,
+          "error_c": -10.9,
+          "offset_after": -9.88
+        },
+        {
+          "bucket": 3,
+          "error_c": -11.5,
+          "offset_after": -11.03
+        },
+        {
+          "bucket": 4,
+          "error_c": -12.5,
+          "offset_after": -11.99
+        },
+        {
+          "bucket": 5,
+          "error_c": -13.1,
+          "offset_after": -12.67
+        },
+        {
+          "bucket": 6,
+          "error_c": -14.0,
+          "offset_after": -13.29
+        },
+        {
+          "bucket": 7,
+          "error_c": -13.4,
+          "offset_after": -13.18
+        },
+        {
+          "bucket": 8,
+          "error_c": -14.4,
+          "offset_after": -13.52
+        },
+        {
+          "bucket": 9,
+          "error_c": -15.1,
+          "offset_after": -13.74
+        },
+        {
+          "bucket": 10,
+          "error_c": -16.1,
+          "offset_after": -14.06
+        },
+        {
+          "bucket": 11,
+          "error_c": -15.5,
+          "offset_after": -13.71
+        },
+        {
+          "bucket": 12,
+          "error_c": -16.1,
+          "offset_after": -13.71
         }
       ]
     }
